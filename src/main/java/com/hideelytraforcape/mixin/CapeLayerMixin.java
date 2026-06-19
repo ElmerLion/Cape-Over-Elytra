@@ -1,5 +1,6 @@
 package com.hideelytraforcape.mixin;
 
+import com.hideelytraforcape.CapeVisibility;
 import com.mojang.blaze3d.vertex.PoseStack;
 import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.renderer.SubmitNodeCollector;
@@ -10,7 +11,6 @@ import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.client.resources.model.EquipmentClientInfo;
 import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.Items;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -43,7 +43,10 @@ public abstract class CapeLayerMixin {
         float partialTick,
         CallbackInfo ci
     ) {
-        if (!shouldShowCapeInstead(renderState)) {
+        if (!CapeVisibility.shouldRenderCapeInstead(
+            renderState,
+            this.hasLayer(renderState.chestEquipment, EquipmentClientInfo.LayerType.WINGS)
+        )) {
             return;
         }
 
@@ -56,7 +59,7 @@ public abstract class CapeLayerMixin {
             this.model,
             renderState,
             poseStack,
-            RenderTypes.armorCutoutNoCull(renderState.skin.cape().texturePath()),
+            RenderTypes.entitySolid(renderState.skin.cape().texturePath()),
             packedLight,
             OverlayTexture.NO_OVERLAY,
             renderState.outlineColor,
@@ -64,12 +67,5 @@ public abstract class CapeLayerMixin {
         );
         poseStack.popPose();
         ci.cancel();
-    }
-
-    private static boolean shouldShowCapeInstead(AvatarRenderState renderState) {
-        return renderState.showCape
-            && renderState.skin != null
-            && renderState.skin.cape() != null
-            && renderState.chestEquipment.is(Items.ELYTRA);
     }
 }

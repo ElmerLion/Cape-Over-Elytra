@@ -37,6 +37,7 @@ MIT License
 - Client-side only; servers do not need it installed
 - Tested against vanilla cape rendering behavior
 - Mods that fully replace vanilla cape rendering may need dedicated compatibility work
+- This branch targets the current `26.1.2` renderer/toolchain; backports to older Minecraft lines should live on separate branches
 
 ## Credits
 
