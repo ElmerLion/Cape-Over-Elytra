@@ -1,10 +1,9 @@
 {
   "required": true,
   "package": "com.hideelytraforcape.mixin",
-  "compatibilityLevel": "JAVA_25",
+  "compatibilityLevel": "JAVA_21",
   "client": [
     "CapeLayerMixin",
-    "EquipmentLayerRendererAccessor",
     "WingsLayerMixin"
   ],
   "injectors": {
