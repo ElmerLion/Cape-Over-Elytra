@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "hide-elytra-for-cape",
+  "version": "${version}",
+  "name": "Cape Over Elytra",
+  "description": "Client-side Fabric mod that keeps your cape visible by hiding the rendered elytra model while it is equipped.",
+  "icon": "assets/hideelytraforcape/icon.png",
+  "authors": ["ElmerLion"],
+  "contributors": ["ElmerLion"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.hideelytraforcape.HideElytraForCapeClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "hideelytraforcape.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.1.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
