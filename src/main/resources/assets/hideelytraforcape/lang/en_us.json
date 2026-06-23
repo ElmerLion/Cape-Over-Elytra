@@ -1,0 +1,7 @@
+{
+  "text.hideelytraforcape.screen.title": "Cape Over Elytra",
+  "text.hideelytraforcape.screen.description": "Choose how the cape should behave when wings are equipped.",
+  "text.hideelytraforcape.option.behavior": "Behavior",
+  "text.hideelytraforcape.mode.cape_over_elytra": "Cape Over Elytra",
+  "text.hideelytraforcape.mode.cape_unless_flying": "Cape Unless Flying"
+}

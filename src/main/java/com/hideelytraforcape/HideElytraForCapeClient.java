@@ -14,6 +14,7 @@ public class HideElytraForCapeClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        ModConfig.load();
         LOGGER.info("Cape Over Elytra loaded.");
     }
 }

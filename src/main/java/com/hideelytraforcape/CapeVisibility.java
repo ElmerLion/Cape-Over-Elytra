@@ -20,7 +20,8 @@ public final class CapeVisibility {
             && renderState.showCape
             && renderState.skin != null
             && renderState.skin.cape() != null
-            && chestHasWings;
+            && chestHasWings
+            && ModConfig.get().renderMode().shouldRenderCape(renderState);
     }
 
     public static boolean hasEquipmentLayer(
