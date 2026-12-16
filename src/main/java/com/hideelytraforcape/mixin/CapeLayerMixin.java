@@ -6,7 +6,6 @@ import net.minecraft.client.model.HumanoidModel;
 import net.minecraft.client.renderer.SubmitNodeCollector;
 import net.minecraft.client.renderer.entity.layers.CapeLayer;
 import net.minecraft.client.renderer.entity.state.AvatarRenderState;
-import net.minecraft.client.renderer.feature.ModelFeatureRenderer;
 import net.minecraft.client.renderer.rendertype.RenderTypes;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.client.resources.model.EquipmentClientInfo;
@@ -62,8 +61,7 @@ public abstract class CapeLayerMixin {
             RenderTypes.entitySolid(renderState.skin.cape().texturePath()),
             packedLight,
             OverlayTexture.NO_OVERLAY,
-            renderState.outlineColor,
-            (ModelFeatureRenderer.CrumblingOverlay) null
+            renderState.outlineColor
         );
         poseStack.popPose();
         ci.cancel();

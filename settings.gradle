@@ -8,4 +8,8 @@ pluginManagement {
 		gradlePluginPortal()
 	}
 }
+if (System.getProperty("os.name").toLowerCase().contains("windows")) {
+    System.setProperty("javax.net.ssl.trustStoreType", System.getProperty("javax.net.ssl.trustStoreType", "Windows-ROOT"))
+}
+
 rootProject.name = "hide-elytra-for-cape"

@@ -10,7 +10,7 @@ Cape Over Elytra is a lightweight client-side Fabric mod that lets you choose ho
 - Client-side only, so servers do not need to install it
 - Simple visual-only change with no gameplay impact
 - Tested on Minecraft capes and OptiFine capes
-- Built for the Fabric 26.1.2 toolchain and Java 25
+- Built for the Fabric 26.4 toolchain and Java 25
 
 ## Installation
 
@@ -22,9 +22,9 @@ Cape Over Elytra is a lightweight client-side Fabric mod that lets you choose ho
 
 ## Requirements
 
-- Minecraft 26.1.2
-- Fabric Loader 0.19.3+
-- Fabric API 0.151.0+26.1.2
+- Minecraft 26.4
+- Fabric Loader 0.20.1+
+- Fabric API 0.169.4+26.4
 - Java 25
 
 ## Building from Source
@@ -42,7 +42,7 @@ MIT License
 - Client-side only; servers do not need it installed
 - Tested against vanilla cape rendering behavior
 - Mods that fully replace vanilla cape rendering may need dedicated compatibility work
-- This branch targets the current `26.1.2` renderer/toolchain; backports to older Minecraft lines should live on separate branches
+- This branch targets the current `26.4` renderer/toolchain; backports to older Minecraft lines should live on separate branches
 
 ## Credits
 
